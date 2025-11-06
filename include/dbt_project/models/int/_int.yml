@@ -1,0 +1,10 @@
+version: 2
+
+models:
+  - name: int_risk_loans_summary
+    description: "level `customer_id` has total loans."
+    columns:
+      - name: customer_id
+        data_tests:
+          - not_null
+          - unique

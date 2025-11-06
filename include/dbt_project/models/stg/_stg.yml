@@ -1,0 +1,26 @@
+version: 2
+
+models:
+  - name: stg_risk_customers
+    description: "Cleaned and standardized customers data."
+    columns:
+      - name: customer_id
+        data_tests:
+          - unique
+          - not_null
+
+  - name: stg_risk_loans
+    description: "Cleaned and standardized loans data."
+    columns:
+      - name: loan_id
+        data_tests:
+          - unique
+          - not_null
+
+  - name: stg_risk_payments
+    description: "Cleaned and standardized payments data."
+    columns:
+      - name: payment_id
+        data_tests:
+          - unique
+          - not_null

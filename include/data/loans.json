@@ -1,0 +1,10 @@
+{"loan_id": "L001", "customer_id": "C001", "loan_amount": 7152.76, "interest_rate": 5.99, "start_date": "2025-01-02", "loan_status": "closed"}
+{"loan_id": "L002", "customer_id": "C002", "loan_amount": 2474.62, "interest_rate": 5.42, "start_date": "2025-09-09", "loan_status": "defaulted"}
+{"loan_id": "L003", "customer_id": "C003", "loan_amount": 1526.11, "interest_rate": 6.09, "start_date": "2024-10-28", "loan_status": "active"}
+{"loan_id": "L004", "customer_id": "C004", "loan_amount": 1839.6, "interest_rate": 5.4, "start_date": "2024-10-04", "loan_status": "closed"}
+{"loan_id": "L005", "customer_id": "C005", "loan_amount": 4844.56, "interest_rate": 5.52, "start_date": "2025-05-27", "loan_status": "defaulted"}
+{"loan_id": "L006", "customer_id": "C006", "loan_amount": 3992.4, "interest_rate": 4.38, "start_date": "2025-05-28", "loan_status": "active"}
+{"loan_id": "L007", "customer_id": "C007", "loan_amount": 2891.69, "interest_rate": 6.72, "start_date": "2025-03-22", "loan_status": "defaulted"}
+{"loan_id": "L008", "customer_id": "C008", "loan_amount": 3362.68, "interest_rate": 9.89, "start_date": "2024-10-21", "loan_status": "defaulted"}
+{"loan_id": "L009", "customer_id": "C009", "loan_amount": 3192.67, "interest_rate": 5.0, "start_date": "2025-06-07", "loan_status": "active"}
+{"loan_id": "L010", "customer_id": "C010", "loan_amount": 6401.49, "interest_rate": 3.17, "start_date": "2025-06-03", "loan_status": "active"}

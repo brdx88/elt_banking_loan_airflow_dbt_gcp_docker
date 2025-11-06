@@ -1,0 +1,14 @@
+version: 2
+
+models:
+  - name: mart_loans_performance
+    description: "Portfolio of customer loans. level `customer_id`."
+    columns:
+      - name: customer_id
+        data_tests:
+          - not_null
+          - unique
+          - relationships:
+              arguments:
+                field: customer_id
+                to: ref('stg_risk_customers')

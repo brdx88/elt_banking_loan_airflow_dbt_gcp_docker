@@ -1,0 +1,14 @@
+version: 2
+
+sources:
+  - name: banking_bronze                  # 'source' display name in dbt
+    database: serious-music-469407-f1     # BigQuery's project id
+    schema: banking_bronze                # BigQuery's dataset name
+    description: "Raw ingested from any sources stored in the bronze layer."
+    tables:
+      - name: risk_customers_raw
+        description: "Raw banking customers data ingested."
+      - name: risk_loans_raw
+        description: "Raw banking loans data ingested."
+      - name: risk_payments_raw
+        description: "Raw banking payments data ingested."
